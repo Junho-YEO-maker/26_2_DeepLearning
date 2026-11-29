@@ -1,0 +1,54 @@
+{
+  "dncnn": {
+    "psnr_mean": 72.61648575967612,
+    "psnr_std": 1.366211253532841,
+    "ssim_mean": 0.9998735509051324,
+    "ssim_std": 3.0089784184093596e-05,
+    "n_images": 40,
+    "cd_error_mean": 66.0186181547995,
+    "cd_error_std": 119.58148995607165,
+    "n_cd_measured": 37,
+    "ler_error_mean": 93.44534960443434,
+    "ler_error_std": 430.6853565195307,
+    "n_ler_measured": 167
+  },
+  "gan": {
+    "psnr_mean": 72.59241530599203,
+    "psnr_std": 2.0420458422149625,
+    "ssim_mean": 0.999828118583107,
+    "ssim_std": 0.0001300278173972821,
+    "n_images": 40,
+    "cd_error_mean": 43.135979468551184,
+    "cd_error_std": 47.96468378857393,
+    "n_cd_measured": 37,
+    "ler_error_mean": 78.35012127534098,
+    "ler_error_std": 96.25218854299945,
+    "n_ler_measured": 164
+  },
+  "cyclegan": {
+    "psnr_mean": 69.25976261946616,
+    "psnr_std": 2.7560325154685033,
+    "ssim_mean": 0.9991951211410524,
+    "ssim_std": 0.0006897105217310022,
+    "n_images": 40,
+    "cd_error_mean": 44.41906842845504,
+    "cd_error_std": 62.71248625479485,
+    "n_cd_measured": 38,
+    "ler_error_mean": 66.45905672038238,
+    "ler_error_std": 121.97420760922311,
+    "n_ler_measured": 171
+  },
+  "diffusion": {
+    "psnr_mean": 71.02913961127778,
+    "psnr_std": 1.2883187172017365,
+    "ssim_mean": 0.9997673126980304,
+    "ssim_std": 6.14849641639893e-05,
+    "n_images": 40,
+    "cd_error_mean": 41.725813289111734,
+    "cd_error_std": 47.03163952697207,
+    "n_cd_measured": 36,
+    "ler_error_mean": 98.29091767519589,
+    "ler_error_std": 251.95419421437114,
+    "n_ler_measured": 165
+  }
+}

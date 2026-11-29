@@ -1,0 +1,382 @@
+nohup: ignoring input
+[INFO] Device: cuda
+
+============================================================
+Training DNCNN on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/low/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/low/test/
+  E1/100 | Loss: 1.521338
+  E10/100 | Loss: 0.004806
+  E20/100 | Loss: 0.003271
+  E30/100 | Loss: 0.002480
+  E40/100 | Loss: 0.002302
+  E50/100 | Loss: 0.001798
+  E60/100 | Loss: 0.001866
+  E70/100 | Loss: 0.001650
+  E80/100 | Loss: 0.001699
+  E90/100 | Loss: 0.001567
+  E100/100 | Loss: 0.001608
+  Training time: 6.1 min
+  Checkpoint saved: checkpoints_patterned/dncnn_low/
+
+============================================================
+Training GAN on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/low/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/low/test/
+  E1/100 | G: 19.0470 | D: 0.6939
+  E10/100 | G: 7.6052 | D: 0.3733
+  E20/100 | G: 7.2420 | D: 0.2010
+  E30/100 | G: 6.5827 | D: 0.2341
+  E40/100 | G: 6.1294 | D: 0.2767
+  E50/100 | G: 5.7868 | D: 0.3267
+  E60/100 | G: 5.9313 | D: 0.2864
+  E70/100 | G: 6.2686 | D: 0.4542
+  E80/100 | G: 5.6646 | D: 0.1946
+  E90/100 | G: 5.7593 | D: 0.2097
+  E100/100 | G: 5.9552 | D: 0.1466
+  Training time: 1.4 min
+  Checkpoint saved: checkpoints_patterned/gan_low/
+
+============================================================
+Training CYCLEGAN on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/low/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/low/test/
+  E1/100 | G: 7.1717 | D: 0.9994
+  E10/100 | G: 3.9962 | D: 0.4645
+  E20/100 | G: 3.5190 | D: 0.4359
+  E30/100 | G: 3.4316 | D: 0.4242
+  E40/100 | G: 3.1059 | D: 0.4020
+  E50/100 | G: 2.7704 | D: 0.5007
+  E60/100 | G: 2.5596 | D: 0.4605
+  E70/100 | G: 2.3947 | D: 0.4624
+  E80/100 | G: 2.3741 | D: 0.4991
+  E90/100 | G: 2.2286 | D: 0.4579
+  E100/100 | G: 2.1386 | D: 0.5619
+  Training time: 19.5 min
+  Checkpoint saved: checkpoints_patterned/cyclegan_low/
+
+============================================================
+Training DIFFUSION on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/low/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/low/test/
+  E1/100 | Loss: 0.474762
+  E10/100 | Loss: 0.043491
+  E20/100 | Loss: 0.020023
+  E30/100 | Loss: 0.013820
+  E40/100 | Loss: 0.013573
+  E50/100 | Loss: 0.022325
+  E60/100 | Loss: 0.012167
+  E70/100 | Loss: 0.031129
+  E80/100 | Loss: 0.019276
+  E90/100 | Loss: 0.034781
+  E100/100 | Loss: 0.014321
+  Training time: 3.7 min
+  Checkpoint saved: checkpoints_patterned/diffusion_low/
+
+============================================================
+Training DNCNN on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/medium/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/medium/test/
+  E1/100 | Loss: 2.045191
+  E10/100 | Loss: 0.006433
+  E20/100 | Loss: 0.004203
+  E30/100 | Loss: 0.003477
+  E40/100 | Loss: 0.002997
+  E50/100 | Loss: 0.002747
+  E60/100 | Loss: 0.002671
+  E70/100 | Loss: 0.002624
+  E80/100 | Loss: 0.002524
+  E90/100 | Loss: 0.002632
+  E100/100 | Loss: 0.002520
+  Training time: 3.6 min
+  Checkpoint saved: checkpoints_patterned/dncnn_medium/
+
+============================================================
+Training GAN on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/medium/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/medium/test/
+  E1/100 | G: 18.4484 | D: 0.6957
+  E10/100 | G: 6.9802 | D: 0.5261
+  E20/100 | G: 6.3772 | D: 0.4958
+  E30/100 | G: 5.9339 | D: 0.5471
+  E40/100 | G: 5.2020 | D: 0.5259
+  E50/100 | G: 5.8992 | D: 0.4149
+  E60/100 | G: 6.5172 | D: 0.3885
+  E70/100 | G: 5.8220 | D: 0.4806
+  E80/100 | G: 5.6839 | D: 0.5313
+  E90/100 | G: 5.0491 | D: 0.5443
+  E100/100 | G: 4.4338 | D: 0.5989
+  Training time: 0.9 min
+  Checkpoint saved: checkpoints_patterned/gan_medium/
+
+============================================================
+Training CYCLEGAN on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/medium/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/medium/test/
+  E1/100 | G: 7.1970 | D: 0.8692
+  E10/100 | G: 4.5042 | D: 0.5247
+  E20/100 | G: 3.7592 | D: 0.4383
+  E30/100 | G: 3.0888 | D: 0.5045
+  E40/100 | G: 3.0644 | D: 0.4478
+  E50/100 | G: 2.6881 | D: 0.4645
+  E60/100 | G: 2.6525 | D: 0.5023
+  E70/100 | G: 2.6430 | D: 0.4504
+  E80/100 | G: 2.4596 | D: 0.4625
+  E90/100 | G: 2.2316 | D: 0.4937
+  E100/100 | G: 2.2146 | D: 0.4552
+  Training time: 10.9 min
+  Checkpoint saved: checkpoints_patterned/cyclegan_medium/
+
+============================================================
+Training DIFFUSION on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/medium/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/medium/test/
+  E1/100 | Loss: 0.376237
+  E10/100 | Loss: 0.039272
+  E20/100 | Loss: 0.034815
+  E30/100 | Loss: 0.030674
+  E40/100 | Loss: 0.026715
+  E50/100 | Loss: 0.018805
+  E60/100 | Loss: 0.027217
+  E70/100 | Loss: 0.019469
+  E80/100 | Loss: 0.026950
+  E90/100 | Loss: 0.034611
+  E100/100 | Loss: 0.016446
+  Training time: 2.3 min
+  Checkpoint saved: checkpoints_patterned/diffusion_medium/
+
+============================================================
+Training DNCNN on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/high/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/high/test/
+  E1/100 | Loss: 1.058165
+  E10/100 | Loss: 0.007249
+  E20/100 | Loss: 0.005813
+  E30/100 | Loss: 0.004585
+  E40/100 | Loss: 0.004655
+  E50/100 | Loss: 0.004080
+  E60/100 | Loss: 0.003899
+  E70/100 | Loss: 0.003847
+  E80/100 | Loss: 0.003755
+  E90/100 | Loss: 0.003795
+  E100/100 | Loss: 0.003764
+  Training time: 3.5 min
+  Checkpoint saved: checkpoints_patterned/dncnn_high/
+
+============================================================
+Training GAN on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/high/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/high/test/
+  E1/100 | G: 20.5283 | D: 0.6964
+  E10/100 | G: 7.9592 | D: 0.5789
+  E20/100 | G: 6.4764 | D: 0.5544
+  E30/100 | G: 6.0333 | D: 0.5888
+  E40/100 | G: 5.5729 | D: 0.6031
+  E50/100 | G: 5.3857 | D: 0.6290
+  E60/100 | G: 5.0306 | D: 0.6786
+  E70/100 | G: 4.8683 | D: 0.6337
+  E80/100 | G: 4.5305 | D: 0.6205
+  E90/100 | G: 4.4152 | D: 0.6266
+  E100/100 | G: 4.3627 | D: 0.6205
+  Training time: 0.9 min
+  Checkpoint saved: checkpoints_patterned/gan_high/
+
+============================================================
+Training CYCLEGAN on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/high/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/high/test/
+  E1/100 | G: 7.1947 | D: 0.7893
+  E10/100 | G: 4.9212 | D: 0.4169
+  E20/100 | G: 4.2459 | D: 0.4261
+  E30/100 | G: 3.5093 | D: 0.4587
+  E40/100 | G: 3.2473 | D: 0.4400
+  E50/100 | G: 2.9404 | D: 0.4678
+  E60/100 | G: 2.9435 | D: 0.4400
+  E70/100 | G: 2.9141 | D: 0.4447
+  E80/100 | G: 2.4351 | D: 0.4971
+  E90/100 | G: 2.3348 | D: 0.4644
+  E100/100 | G: 2.3197 | D: 0.4682
+  Training time: 11.1 min
+  Checkpoint saved: checkpoints_patterned/cyclegan_high/
+
+============================================================
+Training DIFFUSION on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_patterned/high/train/
+  [test] Loaded 40 pairs from data/nffa_patterned/high/test/
+  E1/100 | Loss: 0.483573
+  E10/100 | Loss: 0.030893
+  E20/100 | Loss: 0.024322
+  E30/100 | Loss: 0.033689
+  E40/100 | Loss: 0.027108
+  E50/100 | Loss: 0.030798
+  E60/100 | Loss: 0.022060
+  E70/100 | Loss: 0.046014
+  E80/100 | Loss: 0.025121
+  E90/100 | Loss: 0.028460
+  E100/100 | Loss: 0.024077
+  Training time: 2.6 min
+  Checkpoint saved: checkpoints_patterned/diffusion_high/
+
+============================================================
+ALL TRAINING DONE (REAL DATA)
+============================================================
+/home/jaehyun/26_2_DeepLearning/denoising_SEM/evaluate_real.py:33: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(os.path.join(ckpt_dir, 'best.pth'), map_location=device))
+/home/jaehyun/26_2_DeepLearning/denoising_SEM/evaluate_real.py:36: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(os.path.join(ckpt_dir, 'G_last.pth'), map_location=device))
+/home/jaehyun/26_2_DeepLearning/denoising_SEM/evaluate_real.py:39: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(os.path.join(ckpt_dir, 'G_N2C_last.pth'), map_location=device))
+/home/jaehyun/26_2_DeepLearning/denoising_SEM/evaluate_real.py:42: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(os.path.join(ckpt_dir, 'model_last.pth'), map_location=device))
+[INFO] Device: cuda
+
+============================================================
+Evaluating on low noise (REAL data)
+============================================================
+  Test images: 40
+
+  --- DNCNN ---
+    PSNR: 76.36 ± 1.39
+    SSIM: 1.0000 ± 0.0000
+    CD error: 76.65% ± 210.05% (38 measured)
+    LER error: 64.03% ± 153.90% (174 measured)
+
+  --- GAN ---
+    PSNR: 74.24 ± 1.50
+    SSIM: 0.9999 ± 0.0001
+    CD error: 54.31% ± 88.29% (37 measured)
+    LER error: 61.37% ± 87.93% (162 measured)
+
+  --- CYCLEGAN ---
+    PSNR: 71.19 ± 2.75
+    SSIM: 0.9995 ± 0.0006
+    CD error: 34.39% ± 65.39% (37 measured)
+    LER error: 59.64% ± 115.04% (170 measured)
+
+  --- DIFFUSION ---
+    PSNR: 71.16 ± 1.10
+    SSIM: 0.9995 ± 0.0001
+    CD error: 36.49% ± 53.82% (37 measured)
+    LER error: 64.74% ± 178.46% (163 measured)
+
+  Results saved: results_patterned/results_real_low.json
+
+============================================================
+Evaluating on medium noise (REAL data)
+============================================================
+  Test images: 40
+
+  --- DNCNN ---
+    PSNR: 74.32 ± 1.39
+    SSIM: 0.9999 ± 0.0000
+    CD error: 50.91% ± 60.92% (37 measured)
+    LER error: 57.33% ± 78.32% (170 measured)
+
+  --- GAN ---
+    PSNR: 73.57 ± 1.95
+    SSIM: 0.9999 ± 0.0002
+    CD error: 55.31% ± 109.18% (36 measured)
+    LER error: 97.18% ± 249.72% (150 measured)
+
+  --- CYCLEGAN ---
+    PSNR: 70.97 ± 2.56
+    SSIM: 0.9995 ± 0.0006
+    CD error: 30.16% ± 43.94% (38 measured)
+    LER error: 60.57% ± 86.31% (176 measured)
+
+  --- DIFFUSION ---
+    PSNR: 73.25 ± 1.53
+    SSIM: 0.9999 ± 0.0000
+    CD error: 43.43% ± 58.75% (36 measured)
+    LER error: 47.02% ± 59.53% (169 measured)
+
+  Results saved: results_patterned/results_real_medium.json
+
+============================================================
+Evaluating on high noise (REAL data)
+============================================================
+  Test images: 40
+
+  --- DNCNN ---
+    PSNR: 72.62 ± 1.37
+    SSIM: 0.9999 ± 0.0000
+    CD error: 66.02% ± 119.58% (37 measured)
+    LER error: 93.45% ± 430.69% (167 measured)
+
+  --- GAN ---
+    PSNR: 72.59 ± 2.04
+    SSIM: 0.9998 ± 0.0001
+    CD error: 43.14% ± 47.96% (37 measured)
+    LER error: 78.35% ± 96.25% (164 measured)
+
+  --- CYCLEGAN ---
+    PSNR: 69.26 ± 2.76
+    SSIM: 0.9992 ± 0.0007
+    CD error: 44.42% ± 62.71% (38 measured)
+    LER error: 66.46% ± 121.97% (171 measured)
+
+  --- DIFFUSION ---
+    PSNR: 71.03 ± 1.29
+    SSIM: 0.9998 ± 0.0001
+    CD error: 41.73% ± 47.03% (36 measured)
+    LER error: 98.29% ± 251.95% (165 measured)
+
+  Results saved: results_patterned/results_real_high.json
+
+============================================================
+RANKING COMPARISON (REAL DATA)
+============================================================
+
+--- LOW noise ---
+  PSNR ranking:  dncnn(76.4) > gan(74.2) > cyclegan(71.2) > diffusion(71.2)
+  SSIM ranking:  dncnn(1.000) > gan(1.000) > diffusion(1.000) > cyclegan(0.999)
+  CD ranking:    cyclegan(34.4%) > diffusion(36.5%) > gan(54.3%) > dncnn(76.7%)
+  *** RANKING MISMATCH: PSNR best=dncnn, CD best=cyclegan ***
+
+--- MEDIUM noise ---
+  PSNR ranking:  dncnn(74.3) > gan(73.6) > diffusion(73.2) > cyclegan(71.0)
+  SSIM ranking:  dncnn(1.000) > diffusion(1.000) > gan(1.000) > cyclegan(0.999)
+  CD ranking:    cyclegan(30.2%) > diffusion(43.4%) > dncnn(50.9%) > gan(55.3%)
+  *** RANKING MISMATCH: PSNR best=dncnn, CD best=cyclegan ***
+
+--- HIGH noise ---
+  PSNR ranking:  dncnn(72.6) > gan(72.6) > diffusion(71.0) > cyclegan(69.3)
+  SSIM ranking:  dncnn(1.000) > gan(1.000) > diffusion(1.000) > cyclegan(0.999)
+  CD ranking:    diffusion(41.7%) > gan(43.1%) > cyclegan(44.4%) > dncnn(66.0%)
+  *** RANKING MISMATCH: PSNR best=dncnn, CD best=diffusion ***
+
+============================================================
+EVALUATION DONE (REAL DATA)
+============================================================
+==================================================
+Generating visualizations (Real SEM data)
+==================================================
+
+[1/3] Comparison grids...
+  Saved: results_patterned/figures/comparison_real_low.png
+  Saved: results_patterned/figures/comparison_real_medium.png
+  Saved: results_patterned/figures/comparison_real_high.png
+
+[2/3] Metric bar charts...
+  Saved: results_patterned/figures/psnr_comparison_real.png
+  Saved: results_patterned/figures/cd_error_comparison_real.png
+
+[3/3] PSNR vs CD scatter...
+  Saved: results_patterned/figures/psnr_vs_cd_scatter_real.png
+
+==================================================
+FIGURES DONE (Real SEM)
+==================================================
+ALL_DONE_PATTERNED_REAL

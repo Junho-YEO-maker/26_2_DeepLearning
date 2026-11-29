@@ -1,0 +1,238 @@
+nohup: ignoring input
+[INFO] Device: cuda
+
+============================================================
+Training DNCNN on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/low/train/
+  [test] Loaded 40 pairs from data/nffa_sem/low/test/
+  E1/100 | Loss: 1.706346
+  E10/100 | Loss: 0.005679
+  E20/100 | Loss: 0.003719
+  E30/100 | Loss: 0.003504
+  E40/100 | Loss: 0.002736
+  E50/100 | Loss: 0.002425
+  E60/100 | Loss: 0.002293
+  E70/100 | Loss: 0.002228
+  E80/100 | Loss: 0.002152
+  E90/100 | Loss: 0.002149
+  E100/100 | Loss: 0.002158
+  Training time: 3.5 min
+  Checkpoint saved: checkpoints_real/dncnn_low/
+
+============================================================
+Training GAN on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/low/train/
+  [test] Loaded 40 pairs from data/nffa_sem/low/test/
+  E1/100 | G: 15.2311 | D: 0.6902
+  E10/100 | G: 6.3623 | D: 0.4524
+  E20/100 | G: 5.8394 | D: 0.3830
+  E30/100 | G: 5.5669 | D: 0.4310
+  E40/100 | G: 5.3618 | D: 0.4566
+  E50/100 | G: 4.8786 | D: 0.5296
+  E60/100 | G: 4.8034 | D: 0.5459
+  E70/100 | G: 4.6035 | D: 0.5737
+  E80/100 | G: 4.7615 | D: 0.5378
+  E90/100 | G: 4.5620 | D: 0.5819
+  E100/100 | G: 4.5872 | D: 0.5840
+  Training time: 0.9 min
+  Checkpoint saved: checkpoints_real/gan_low/
+
+============================================================
+Training CYCLEGAN on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/low/train/
+  [test] Loaded 40 pairs from data/nffa_sem/low/test/
+  E1/100 | G: 5.3951 | D: 0.8802
+  E10/100 | G: 3.7236 | D: 0.4974
+  E20/100 | G: 3.0946 | D: 0.4667
+  E30/100 | G: 2.8099 | D: 0.4944
+  E40/100 | G: 2.5690 | D: 0.4663
+  E50/100 | G: 2.3279 | D: 0.4460
+  E60/100 | G: 2.2455 | D: 0.4561
+  E70/100 | G: 2.0997 | D: 0.4590
+  E80/100 | G: 1.9214 | D: 0.4832
+  E90/100 | G: 1.8164 | D: 0.4604
+  E100/100 | G: 1.7366 | D: 0.4722
+  Training time: 11.3 min
+  Checkpoint saved: checkpoints_real/cyclegan_low/
+
+============================================================
+Training DIFFUSION on low noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/low/train/
+  [test] Loaded 40 pairs from data/nffa_sem/low/test/
+  E1/100 | Loss: 0.447571
+  E10/100 | Loss: 0.032708
+  E20/100 | Loss: 0.028667
+  E30/100 | Loss: 0.029385
+  E40/100 | Loss: 0.024715
+  E50/100 | Loss: 0.014503
+  E60/100 | Loss: 0.024697
+  E70/100 | Loss: 0.022464
+  E80/100 | Loss: 0.019456
+  E90/100 | Loss: 0.014240
+  E100/100 | Loss: 0.013995
+  Training time: 2.4 min
+  Checkpoint saved: checkpoints_real/diffusion_low/
+
+============================================================
+Training DNCNN on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/medium/train/
+  [test] Loaded 40 pairs from data/nffa_sem/medium/test/
+  E1/100 | Loss: 1.520218
+  E10/100 | Loss: 0.007108
+  E20/100 | Loss: 0.004866
+  E30/100 | Loss: 0.004235
+  E40/100 | Loss: 0.003899
+  E50/100 | Loss: 0.003666
+  E60/100 | Loss: 0.003394
+  E70/100 | Loss: 0.003287
+  E80/100 | Loss: 0.003243
+  E90/100 | Loss: 0.003246
+  E100/100 | Loss: 0.003195
+  Training time: 3.7 min
+  Checkpoint saved: checkpoints_real/dncnn_medium/
+
+============================================================
+Training GAN on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/medium/train/
+  [test] Loaded 40 pairs from data/nffa_sem/medium/test/
+  E1/100 | G: 16.2166 | D: 0.6879
+  E10/100 | G: 6.4730 | D: 0.6105
+  E20/100 | G: 6.0688 | D: 0.5148
+  E30/100 | G: 6.1521 | D: 0.4480
+  E40/100 | G: 6.2328 | D: 0.3571
+  E50/100 | G: 6.5312 | D: 0.4379
+  E60/100 | G: 6.2609 | D: 0.4360
+  E70/100 | G: 5.6694 | D: 0.5651
+  E80/100 | G: 5.5188 | D: 0.5731
+  E90/100 | G: 5.1824 | D: 0.6118
+  E100/100 | G: 5.0311 | D: 0.6299
+  Training time: 1.0 min
+  Checkpoint saved: checkpoints_real/gan_medium/
+
+============================================================
+Training CYCLEGAN on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/medium/train/
+  [test] Loaded 40 pairs from data/nffa_sem/medium/test/
+  E1/100 | G: 5.7506 | D: 0.9027
+  E10/100 | G: 3.8033 | D: 0.4768
+  E20/100 | G: 3.2964 | D: 0.4631
+  E30/100 | G: 2.7239 | D: 0.4783
+  E40/100 | G: 2.6637 | D: 0.4650
+  E50/100 | G: 2.4148 | D: 0.4696
+  E60/100 | G: 2.2118 | D: 0.4769
+  E70/100 | G: 2.1170 | D: 0.4694
+  E80/100 | G: 1.9056 | D: 0.4908
+  E90/100 | G: 1.8685 | D: 0.4635
+  E100/100 | G: 1.7772 | D: 0.4601
+  Training time: 11.2 min
+  Checkpoint saved: checkpoints_real/cyclegan_medium/
+
+============================================================
+Training DIFFUSION on medium noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/medium/train/
+  [test] Loaded 40 pairs from data/nffa_sem/medium/test/
+  E1/100 | Loss: 0.575935
+  E10/100 | Loss: 0.042593
+  E20/100 | Loss: 0.033116
+  E30/100 | Loss: 0.029496
+  E40/100 | Loss: 0.032307
+  E50/100 | Loss: 0.024124
+  E60/100 | Loss: 0.032086
+  E70/100 | Loss: 0.033460
+  E80/100 | Loss: 0.030601
+  E90/100 | Loss: 0.041210
+  E100/100 | Loss: 0.032583
+  Training time: 2.6 min
+  Checkpoint saved: checkpoints_real/diffusion_medium/
+
+============================================================
+Training DNCNN on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/high/train/
+  [test] Loaded 40 pairs from data/nffa_sem/high/test/
+  E1/100 | Loss: 2.523987
+  E10/100 | Loss: 0.009694
+  E20/100 | Loss: 0.006995
+  E30/100 | Loss: 0.006209
+  E40/100 | Loss: 0.005965
+  E50/100 | Loss: 0.005520
+  E60/100 | Loss: 0.005246
+  E70/100 | Loss: 0.005448
+  E80/100 | Loss: 0.005138
+  E90/100 | Loss: 0.005123
+  E100/100 | Loss: 0.005087
+  Training time: 3.7 min
+  Checkpoint saved: checkpoints_real/dncnn_high/
+
+============================================================
+Training GAN on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/high/train/
+  [test] Loaded 40 pairs from data/nffa_sem/high/test/
+  E1/100 | G: 16.6808 | D: 0.6950
+  E10/100 | G: 7.4430 | D: 0.6355
+  E20/100 | G: 7.0835 | D: 0.5458
+  E30/100 | G: 6.6432 | D: 0.5963
+  E40/100 | G: 6.3211 | D: 0.6124
+  E50/100 | G: 5.8581 | D: 0.6067
+  E60/100 | G: 5.7307 | D: 0.6114
+  E70/100 | G: 5.6600 | D: 0.5944
+  E80/100 | G: 5.6430 | D: 0.6066
+  E90/100 | G: 5.3520 | D: 0.6244
+  E100/100 | G: 5.2059 | D: 0.6231
+  Training time: 0.9 min
+  Checkpoint saved: checkpoints_real/gan_high/
+
+============================================================
+Training CYCLEGAN on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/high/train/
+  [test] Loaded 40 pairs from data/nffa_sem/high/test/
+  E1/100 | G: 6.0094 | D: 0.8048
+  E10/100 | G: 4.3413 | D: 0.5002
+  E20/100 | G: 3.7487 | D: 0.5487
+  E30/100 | G: 3.1249 | D: 0.4546
+  E40/100 | G: 2.7937 | D: 0.4446
+  E50/100 | G: 2.7608 | D: 0.4428
+  E60/100 | G: 2.3927 | D: 0.4530
+  E70/100 | G: 2.1934 | D: 0.4552
+  E80/100 | G: 2.2014 | D: 0.4852
+  E90/100 | G: 2.0934 | D: 0.4778
+  E100/100 | G: 2.0181 | D: 0.4736
+  Training time: 11.3 min
+  Checkpoint saved: checkpoints_real/cyclegan_high/
+
+============================================================
+Training DIFFUSION on high noise (REAL data)
+============================================================
+  [train] Loaded 160 pairs from data/nffa_sem/high/train/
+  [test] Loaded 40 pairs from data/nffa_sem/high/test/
+  E1/100 | Loss: 0.454693
+  E10/100 | Loss: 0.044032
+  E20/100 | Loss: 0.032576
+  E30/100 | Loss: 0.047758
+  E40/100 | Loss: 0.045447
+  E50/100 | Loss: 0.025577
+  E60/100 | Loss: 0.024278
+  E70/100 | Loss: 0.020604
+  E80/100 | Loss: 0.048777
+  E90/100 | Loss: 0.028181
+  E100/100 | Loss: 0.032726
+  Training time: 2.6 min
+  Checkpoint saved: checkpoints_real/diffusion_high/
+
+============================================================
+ALL TRAINING DONE (REAL DATA)
+============================================================
+  File "/home/jaehyun/26_2_DeepLearning/denoising_SEM/evaluate_real.py", line 179
+    print(f"  PSNR ranking:  {' > '.join([f'{m}({v[\"psnr_mean\"]:.1f})' for m, v in psnr_ranking])}")
+                                                                                                     ^
+SyntaxError: f-string expression part cannot include a backslash
